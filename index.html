@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sourdough in My Dutch Oven</title>
+<meta name="description" content="Something I thought only professional bakers could make is now rising in my Dutch oven.">
+<style>
+  :root {
+    --bg: #faf5ec;
+    --paper: #fffdf8;
+    --ink: #2e2620;
+    --muted: #7a6c5d;
+    --accent: #b4571f;
+    --line: #e6dccb;
+    --card: #f3eadb;
+    --ph: #efe4d0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1d1814;
+      --paper: #26201a;
+      --ink: #f1e8da;
+      --muted: #b2a290;
+      --accent: #e08a52;
+      --line: #3b3228;
+      --card: #30281f;
+      --ph: #342b21;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    font-size: 18px;
+    line-height: 1.7;
+  }
+  .page {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 28px 20px 72px;
+  }
+  .eyebrow {
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 14px;
+  }
+  h1 {
+    font-size: clamp(28px, 6vw, 40px);
+    line-height: 1.2;
+    margin: 0 0 18px;
+    letter-spacing: -.01em;
+  }
+  h2 {
+    font-size: clamp(21px, 4.2vw, 26px);
+    line-height: 1.3;
+    margin: 48px 0 14px;
+    padding-top: 22px;
+    border-top: 1px solid var(--line);
+  }
+  h2 .num {
+    display: inline-block;
+    min-width: 1.6em;
+    color: var(--accent);
+  }
+  p { margin: 0 0 16px; }
+  .lede {
+    font-size: 21px;
+    color: var(--ink);
+    border-left: 3px solid var(--accent);
+    padding-left: 16px;
+    margin: 28px 0 8px;
+  }
+  .sub { color: var(--muted); font-style: italic; }
+
+  .terms { list-style: none; padding: 0; margin: 18px 0 22px; display: grid; gap: 12px; }
+  .terms li {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px 16px;
+  }
+  .terms strong { color: var(--accent); }
+
+  .poke {
+    display: grid;
+    gap: 12px;
+    margin: 18px 0 22px;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 640px) { .poke { grid-template-columns: repeat(3, 1fr); } }
+  .poke div {
+    background: var(--card);
+    border-radius: 12px;
+    padding: 14px 16px;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  .poke b {
+    display: block;
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+  .poke .go b { color: var(--accent); }
+
+  figure { margin: 24px 0; }
+  .ph {
+    background: var(--ph);
+    border: 2px dashed var(--line);
+    border-radius: 12px;
+    min-height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    color: var(--muted);
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 15px;
+  }
+  figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+  }
+  figcaption {
+    font-size: 14px;
+    color: var(--muted);
+    margin-top: 8px;
+    font-style: italic;
+  }
+  .pair { display: grid; gap: 16px; }
+  @media (min-width: 640px) { .pair { grid-template-columns: 1fr 1fr; } }
+  .pair figure { margin: 0; }
+
+  .takeaway {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 20px 22px;
+  }
+  .takeaway p:last-child { margin-bottom: 0; }
+  footer {
+    margin-top: 40px;
+    color: var(--muted);
+    font-size: 14px;
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <p class="eyebrow">Take-home &middot; Part 1 &middot; Topic deep dive</p>
+  <h1>Sourdough: Something I thought only professional bakers could make is now rising in my Dutch oven</h1>
+
+  <p class="lede">Most people believe two things about sourdough, and both are wrong.</p>
+
+  <h2><span class="num">1.</span>The recipe is the least important part, so trust your gut</h2>
+
+  <p>Sourdough isn't really a recipe. It's a living fermentation, and a recipe is written for someone else's starter, flour, and kitchen. Following it to the minute doesn't guarantee anything. What matters is learning to read the dough, and that starts with understanding your starter. Even the recipe's water-to-flour ratio can be off, depending on what kind of flour you use.</p>
+
+  <p>Here's what's happening inside it:</p>
+
+  <ul class="terms">
+    <li><strong>The starter</strong> is a living culture of wild yeast and bacteria. The yeast make carbon dioxide, the gas that lifts the dough. The bacteria make the acids that give sourdough its tang.</li>
+    <li><strong>The dough</strong> is a gluten network trapping that gas. Stretch-and-folds strengthen it, and shaping adds surface tension so the loaf rises up instead of out. Too little fermentation gives a dense crumb. Too much, and the acid weakens the gluten until the dough turns slack.</li>
+    <li><strong>The clock</strong> is set by temperature, how you feed the starter, and how much starter you use. That's why "bake for X hours" fails: your kitchen isn't the recipe writer's kitchen.</li>
+  </ul>
+
+  <p>So you read signs instead of timers. Bake with your starter near its peak: risen, bubbly, and domed, but not yet falling. For the dough, learn the poke test. Once the shaped loaf is proofing, flour your finger and press in gently.</p>
+
+  <div class="poke">
+    <div><b>Springs back fast</b>It needs more time.</div>
+    <div class="go"><b>Springs back slowly, leaves a small dent</b>It's ready to bake.</div>
+    <div><b>Doesn't spring back at all</b>It's overproofed, so bake it now.</div>
+  </div>
+
+  <p>By then, the dough should also feel smooth and hold its shape instead of sticking to your hands.</p>
+
+  <h2><span class="num">2.</span>It's easy, once you know what you're doing</h2>
+
+  <p>Growing up, I assumed sourdough was something only professional bakers could make. Later I learned it's just flour, water, salt, and a starter, and figured it must be easy. Both ideas are wrong. It <em>is</em> easy, but only once you know what you're doing. My first loaves proved it.</p>
+
+  <div class="pair">
+    <figure>
+      <div class="ph">Photo placeholder:<br>early loaf (Exhibit A)</div>
+      <!-- Replace the placeholder div above with:
+      <img src="images/early-loaf.jpg" alt="An early homemade sourdough loaf on a wooden cutting board"> -->
+      <figcaption>Exhibit A</figcaption>
+    </figure>
+    <figure>
+      <div class="ph">Photo placeholder:<br>dense crumb (Exhibit B)</div>
+      <!-- Replace the placeholder div above with:
+      <img src="images/dense-crumb.jpg" alt="A sliced early sourdough loaf showing a dense, uneven crumb"> -->
+      <figcaption>Exhibit B</figcaption>
+    </figure>
+  </div>
+
+  <p>I was frustrated and confused. I followed the recipes and watched YouTube tutorials, and the loaves still came out dense. The worst part was that I couldn't tell <em>why</em>. Was it the flour, the timing, my kneading, or the starter? I talked it out with everyone. An Uber driver showed me how to knead dough while driving (we both survived). My mom became convinced that if I didn't answer her messages, my starter had food-poisoned me. (She still doesn't trust it.) But nobody could fix it from the outside, because the problem wasn't technique. I didn't know how to read what my dough was telling me.</p>
+
+  <p>My starter bubbled and rose, but it always looked a little sad. I kept only about 10 grams, so the movement was tiny and I couldn't tell when it peaked. I was probably feeding it too early or too late without knowing it. Then a coworker who'd been baking for years gave me his starter, which he kept at 70 grams. I'm not claiming 70 grams is healthier. The difference was that the rise and fall were finally <em>visible</em>.</p>
+
+  <p>That's where the learning actually began. Now I check my starter regularly and feed it once I've seen a complete rise and fall cycle, so I'm responding to what it's doing instead of the clock. Once I could read the starter, I could read the dough: when it had grown enough, how it felt, how it responded to a poke. My loaves became forgiving. I skipped folds, proofed too long, and the dough still rose. I still mess it up sometimes, but now I know <em>why</em>, and that's the difference.</p>
+
+  <figure>
+    <div class="ph">Photo placeholder:<br>later, well-risen loaf</div>
+    <!-- Replace the placeholder div above with:
+    <img src="images/later-loaf.jpg" alt="A golden, well-risen sourdough loaf with a flour swirl, resting on parchment paper"> -->
+    <figcaption>A later loaf. Still learning, but we're getting there.</figcaption>
+  </figure>
+
+  <h2>What still confuses me</h2>
+
+  <p>How many stretch-and-folds are enough? Every recipe gives a number, but I've skipped a few and the loaves still turned out great. It feels like the dough develops itself with time. I don't know whether those folds matter less than recipes claim, or whether my dough, flour, and kitchen happen to be forgiving. If you've figured it out, I'd love to know.</p>
+
+  <h2>My takeaway</h2>
+
+  <div class="takeaway">
+    <p>A year ago, I thought sourdough belonged to professional bakers. Now it's rising in my Dutch oven. My takeaway: treat your sourdough like a pet. Each one has its own personality, and a recipe can't tell you what yours needs. Only watching it can.</p>
+    <p class="sub">I still mess it up sometimes. But we'll get there.</p>
+  </div>
+
+  <footer>Candice's kitchen notes</footer>
+
+</main>
+</body>
+</html>
