@@ -79,6 +79,23 @@
   }
   .sub { color: var(--muted); font-style: italic; }
 
+  .intro {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 16px 20px;
+    margin: 8px 0 8px;
+    font-size: 17px;
+  }
+  .intro p { margin: 0; }
+  .intro p + p { margin-top: 6px; }
+  .intro strong {
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
   .myths { display: grid; gap: 14px; margin: 20px 0 8px; }
   .myth-card {
     background: var(--paper);
@@ -186,6 +203,11 @@
 
   <p class="eyebrow">Take-home &middot; Part 1 &middot; Topic deep dive</p>
   <h1>Sourdough: Something I thought only professional bakers could make is now rising in my Dutch oven</h1>
+
+  <div class="intro">
+    <p><strong>Sourdough in 30 seconds</strong></p>
+    <p>Sourdough is bread made without packaged yeast. Instead, it rises with a <em>starter</em>: a jar of flour and water that you feed regularly, which fills up with wild yeast and bacteria naturally found in flour and the air. Before packaged yeast existed, this was how bread was made, and people have been baking it for thousands of years. The slightly tangy flavor is where the name comes from.</p>
+  </div>
 
   <p class="lede">Most people believe two things about sourdough, and both are wrong.</p>
 
